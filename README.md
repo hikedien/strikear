@@ -8,7 +8,7 @@ Game bắn súng đối kháng AR nhiều người theo thời gian thực. Sân
 
 - Điện thoại Android chip 64-bit, có [hỗ trợ ARCore](https://developers.google.com/ar/devices).
 - Marker in ra giấy A4 (`strikear-marker-A4.pdf`), in tỷ lệ 100%.
-- Địa chỉ server Strike AR trong cùng mạng Wi-Fi, do người tổ chức trận cung cấp. Bản tải về không kèm server.
+- Địa chỉ server Strike AR cùng phiên bản với app, trong cùng mạng Wi-Fi, do người tổ chức trận cung cấp. Bản tải về không kèm server.
 
 ## Cách chơi
 
@@ -24,7 +24,8 @@ Game bắn súng đối kháng AR nhiều người theo thời gian thực. Sân
 | Đấu đội | Phe nào đủ số mạng trước thì thắng |
 | Chiếm điểm | Đứng trong khu để chiếm, giữ khu để ghi điểm |
 | Đấu đơn | Ai cũng là địch, hạ nhiều nhất thì thắng |
-| Đua súng | Hạ một người thì đổi súng, qua hết 10 khẩu là thắng |
+| Đua súng | Hạ một người thì đổi súng, qua hết 12 khẩu là thắng |
+| Chống robot | Một mình hoặc cả nhóm đánh từng đợt robot ảo, qua đủ số đợt là thắng |
 
 ## An toàn
 
