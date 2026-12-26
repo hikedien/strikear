@@ -7,7 +7,7 @@ Game bắn súng đối kháng AR nhiều người theo thời gian thực. Sân
 ## Cần có
 
 - Điện thoại Android chip 64-bit, có [hỗ trợ ARCore](https://developers.google.com/ar/devices).
-- Marker in ra giấy A4 (`strikear-marker-A4.pdf`), in tỷ lệ 100%.
+- Marker in ra giấy A4 (`strikear-marker-A4.pdf`), in tỷ lệ 100%. Chơi Chống robot một mình thì không cần.
 - Địa chỉ server Strike AR cùng phiên bản với app, trong cùng mạng Wi-Fi, do người tổ chức trận cung cấp. Bản tải về không kèm server.
 
 ## Cách chơi
@@ -16,6 +16,8 @@ Game bắn súng đối kháng AR nhiều người theo thời gian thực. Sân
 2. Mở app, nhập tên và kết nối server. Một người tạo phòng, người khác vào bằng mã.
 3. Mỗi người quét marker 1 rồi marker 2 tới khi hiện "Đã căn sân".
 4. Chủ phòng chọn chế độ, đi tới từng chỗ để đặt các khu cần thiết, rồi bắt đầu.
+
+Chơi một mình: tạo phòng, chọn Chống robot rồi bắt đầu, bỏ qua bước 1 và 3.
 
 | Chế độ | Luật |
 |---|---|
